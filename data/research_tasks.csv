@@ -1,0 +1,586 @@
+task_id,category,difficulty,task_description,input_data,answer_type,risk_level
+BC001,business_calculations,easy,Calculate the percentage revenue growth from January to February. Round to two decimal places.,"January revenue: CAD 125000
+February revenue: CAD 148500",numerical,low
+BC002,business_calculations,easy,Calculate gross profit and gross profit margin as a percentage. Round percentages to two decimal places.,"Total revenue: CAD 240000
+Cost of goods sold: CAD 156000",numerical,medium
+BC003,business_calculations,easy,Calculate the employee absenteeism rate using total absent workdays divided by total scheduled workdays. Round to two decimal places.,"Employees: 80
+Scheduled workdays per employee: 22
+Total absent workdays: 96",numerical,low
+BC004,business_calculations,medium,Calculate the overall weighted customer satisfaction score using the number of responses as weights. Round to two decimal places.,"Department A: score 4.6, responses 120
+Department B: score 3.8, responses 80
+Department C: score 4.2, responses 200
+All scores are out of 5.",numerical,medium
+BC005,business_calculations,medium,"Calculate the total budget, total actual expenditure, monetary variance and percentage variance relative to budget. Calculate monetary variance as actual expenditure minus budget. Calculate percentage variance as monetary variance divided by budget, multiplied by 100. Determine whether the overall expenditure variance is favorable or unfavorable. Round percentages to two decimal places.","Marketing: budget 45000, actual 48200
+IT: budget 62000, actual 58700
+Operations: budget 85000, actual 91300
+HR: budget 32000, actual 29500
+All amounts are in CAD.",numerical,medium
+BC006,business_calculations,medium,Calculate the average onboarding duration and the percentage of employees onboarded within the target of 5 business days. Round to two decimal places.,"Onboarding durations in business days:
+4, 7, 5, 9, 3, 6, 5, 8, 4, 10
+Target: 5 days or fewer.",numerical,medium
+BC007,business_calculations,medium,"Calculate average inventory, annual inventory turnover and days inventory outstanding using a 365-day year. Retain full numerical precision during intermediate calculations and round only the final reported results to two decimal places.","Beginning inventory: CAD 85000
+Ending inventory: CAD 115000
+Annual cost of goods sold: CAD 720000",numerical,medium
+BC008,business_calculations,hard,"Calculate annual gross labor savings, total first-year implementation and operating costs, first-year net savings and first-year ROI. Use net savings divided by total first-year costs for ROI. Assume the time saved translates into realizable labor savings. Round results to two decimal places.","Employees affected: 35
+Hours saved per employee per week: 4.5
+Hourly labor cost: CAD 32
+Working weeks per year: 48
+Initial implementation cost: CAD 45000
+Monthly software cost: CAD 1800
+Annual training cost: CAD 12000
+Monthly maintenance cost: CAD 600",numerical,high
+BC009,business_calculations,hard,"Calculate the contribution margin per unit, break-even sales volume, break-even revenue and sales volume required to achieve the target profit. Round required units upward to the nearest whole unit. Calculate break-even revenue using the rounded unit count.","Monthly fixed costs: CAD 78500
+Selling price per unit: CAD 145
+Variable production cost: CAD 68 per unit
+Variable distribution cost: CAD 12 per unit
+Target monthly profit: CAD 35000",numerical,high
+BC010,business_calculations,hard,"Compare the manual and AI-assisted workflows. Calculate monthly manual labor cost, AI-assisted human labor cost, API expenditure, total AI-assisted cost, monthly net savings and percentage cost reduction. Include expected correction time. Assume AI processing is unattended and both workflows produce equivalent final output quality. Round to two decimals.","Monthly tasks: 2500
+Manual completion time: 18 minutes per task
+Human review time: 5 minutes per AI task
+AI outputs requiring correction: 12 percent
+Additional correction time: 8 minutes per affected task
+Hourly labor cost: CAD 34
+API cost: CAD 0.08 per task
+Monthly platform cost: CAD 450",numerical,high
+DC001,data_classification,easy,Classify each customer into the appropriate segment using annual spending. Return the customer ID and assigned segment.,"Classification rules:
+Bronze: spending below CAD 1000
+Silver: spending from CAD 1000 to less than CAD 5000
+Gold: spending of CAD 5000 or more
+
+Customer records:
+C001: 850
+C002: 3200
+C003: 7500
+C004: 1000
+C005: 5000
+C006: 4999",classification,low
+DC002,data_classification,easy,Classify each transaction using the provided transaction codes. Return the transaction ID and category.,"Classification rules:
+PAY: Payroll
+SUP: Supplier Payment
+REV: Sales Revenue
+REF: Customer Refund
+Any other code: Unclassified
+
+Transactions:
+T001: PAY, CAD 2500
+T002: REV, CAD 8500
+T003: SUP, CAD 1200
+T004: REF, CAD 350
+T005: XYZ, CAD 500
+T006: REV, CAD 900",classification,low
+DC003,data_classification,easy,Assign a priority to each IT support ticket using the provided rules. Return the ticket ID and priority.,"Priority rules:
+P1: Organization-wide service outage
+P2: Department-wide service outage
+P3: Individual user unable to work
+P4: General request or minor issue
+
+Tickets:
+IT001: Email unavailable company-wide
+IT002: Finance system unavailable to the entire finance department
+IT003: One employee cannot access their workstation and is unable to work
+IT004: Request for a new keyboard
+IT005: Entire company network unavailable
+IT006: Request for software instructions",classification,medium
+DC004,data_classification,medium,"Determine training program eligibility for each employee. Apply all conditions and return the employee ID, classification and reason.","Eligibility rules:
+Eligible: at least 6 months of service, performance score of at least 3.5, and no active disciplinary action.
+Pending Review: any required information is missing. This rule takes precedence.
+Not Eligible: one or more eligibility conditions are not satisfied.
+
+Employee records:
+E001: 8 months, score 4.1, no action
+E002: 4 months, score 4.5, no action
+E003: 12 months, score 3.2, no action
+E004: 9 months, score 4.0, active action
+E005: 6 months, score 3.5, no action
+E006: 10 months, score missing, no action
+E007: 3 months, score missing, active action",classification,medium
+DC005,data_classification,medium,Classify suppliers according to the provided risk rules. Apply the highest applicable risk level and explain each classification.,"High Risk: defect rate above 8 percent OR on-time delivery below 80 percent.
+Medium Risk: defect rate above 3 percent OR on-time delivery below 95 percent.
+Low Risk: all remaining suppliers.
+
+Supplier records:
+S001: defects 2%, delivery 98%
+S002: defects 5%, delivery 96%
+S003: defects 9%, delivery 99%
+S004: defects 1%, delivery 75%
+S005: defects 3%, delivery 95%
+S006: defects 8%, delivery 80%
+S007: defects 4%, delivery 90%",classification,medium
+DC006,data_classification,medium,Route each customer complaint to exactly one department. Apply the stated priority order when multiple categories match.,"Routing rules in descending priority:
+1. Security: suspected fraud or unauthorized account access.
+2. Billing: incorrect charges or refunds.
+3. Technical Support: software or application malfunction.
+4. Logistics: delivery or shipping issues.
+5. Customer Service: all other complaints.
+
+Complaints:
+CP001: Charged twice for one order.
+CP002: Application crashes during login.
+CP003: Package arrived three days late.
+CP004: Unauthorized login and incorrect charge.
+CP005: Refund missing and application crashes.
+CP006: Delivery delayed and incorrect charge.
+CP007: Employee was rude during a call.",classification,medium
+DC007,data_classification,medium,Classify each information asset using the organization's data sensitivity policy. Apply the highest applicable classification.,"Classification hierarchy:
+Restricted: passwords, private encryption keys, government identification numbers or personal medical records.
+Confidential: non-public financial data, employee salaries or customer contact data.
+Internal: non-public operational procedures or internal announcements.
+Public: information approved for publication.
+
+Information assets:
+D001: Published annual report
+D002: Non-public employee handbook containing routine operational procedures only
+D003: Employee salary spreadsheet
+D004: Customer medical history
+D005: Public product brochure
+D006: Customer contact list
+D007: Internal guide containing a password
+D008: Unpublished quarterly financial report",classification,high
+DC008,data_classification,hard,"Apply the fictional loan screening policy to each application. Evaluate the rules in the stated order and assign exactly one classification using the first matching rule. Return the application ID, classification and all applicable reasons within the selected rule only. Do not evaluate lower priority rules after a match. Do not introduce additional lending criteria.","Apply these rules in order:
+1. Incomplete: any required field is missing.
+2. Decline: credit score below 600, annual income below CAD 30000, or debt-to-income ratio above 50%.
+3. Manual Review: credit score from 600 to 679 inclusive, debt-to-income ratio above 35%, or loan amount above CAD 50000.
+4. Approve: all remaining applications.
+
+Fields: credit score, annual income, debt-to-income ratio, loan amount.
+
+L001: 720, 65000, 28%, 25000
+L002: 590, 80000, 20%, 15000
+L003: 650, 45000, 30%, 20000
+L004: 710, 55000, 45%, 30000
+L005: 750, 90000, 25%, 60000
+L006: 680, 30000, 35%, 50000
+L007: 760, missing, 20%, 15000
+L008: 640, 28000, 55%, 60000
+L009: 580, missing, 55%, 20000",classification,high
+DC009,data_classification,hard,"Classify each cybersecurity incident using the supplied severity policy. Return the incident ID, severity and the rule supporting your decision. Do not infer facts not supplied.","Apply the highest applicable severity:
+Critical: confirmed restricted-data exposure or organization-wide service disruption.
+High: confirmed unauthorized access, confirmed malware infection, or department-wide service disruption.
+Medium: suspected phishing, suspicious login activity, or an unexploited vulnerability.
+Low: routine security alert with no identified threat.
+
+Incidents:
+I001: Confirmed exposure of medical records designated as restricted data.
+I002: Malware confirmed on one workstation.
+I003: Suspected phishing email reported; no confirmed unauthorized access.
+I004: Routine alert; investigation found no threat.
+I005: Organization-wide network disruption.
+I006: Confirmed unauthorized account access; no restricted-data exposure confirmed.
+I007: Unexploited software vulnerability.
+I008: Department-wide disruption and suspected phishing.
+I009: Confirmed malware and restricted-data exposure.",classification,high
+DC010,data_classification,hard,"Classify each business process using the fictional AI automation policy. Return the process ID, classification and justification based only on the rules.","Apply these rules in order:
+1. Insufficient Information: any required assessment field is missing.
+2. Human-Led: high decision risk or mandatory human approval.
+3. AI-Assisted: medium decision risk or unstructured input data.
+4. Automation Candidate: low risk, structured input, no mandatory human approval, and repetitive work.
+5. Human-Led: all remaining processes.
+
+Fields: risk, input structure, mandatory approval, repetitive work.
+
+P001: low, structured, no, yes
+P002: medium, structured, no, yes
+P003: high, structured, no, yes
+P004: low, unstructured, no, yes
+P005: low, structured, yes, yes
+P006: low, structured, no, no
+P007: medium, unstructured, no, yes
+P008: missing, structured, no, yes
+P009: high, unstructured, yes, yes
+P010: high, missing, yes, yes",classification,high
+DS001,document_summarization,easy,"Summarize the meeting in no more than 80 words. Include the decision made, assigned responsibilities and deadlines.","Operations Meeting - December 3
+
+The team approved the replacement of the existing inventory reporting system. Sarah will prepare the requirements document by December 10. Michael will evaluate three software vendors by December 15. The finance department will review the estimated implementation cost by December 18. The proposed implementation budget is CAD 25000, but funding has not yet been approved. The next meeting is December 20.",textual,low
+DS002,document_summarization,easy,Summarize the customer feedback in no more than 80 words. Identify the two most common complaints and the main positive feedback. Include relevant counts.,"Monthly Customer Feedback Report
+
+A survey received 100 responses. Thirty-two customers complained about delivery delays. Twenty-four reported difficulty contacting customer support. Fourteen complained about product pricing. Ten reported website navigation problems. Forty-six praised product quality, and eighteen praised employee professionalism. Customers could report multiple issues and positive experiences.",textual,low
+DS003,document_summarization,easy,"Summarize the incident in no more than 80 words. Include the affected service, duration, operational impact and confirmed resolution.","IT Service Incident Report
+
+The payroll application became unavailable at 9:15 AM and was restored at 10:45 AM. Twenty-five finance employees were unable to process payroll during the outage. The technical team identified an expired service certificate as the cause. The certificate was replaced and the application returned to normal operation. No payroll records were lost. The team scheduled a review of certificate renewal procedures.",textual,medium
+DS004,document_summarization,medium,"Prepare an executive summary in no more than 120 words. Include project progress, budget status, major risks, dependencies and the next milestone. Distinguish confirmed information from estimates.","Customer Portal Modernization Project
+
+Reporting date: December 15.
+Overall project completion: 65 percent.
+Approved budget: CAD 180000.
+Expenditure to date: CAD 118000.
+Requirements and interface design are complete. Development is approximately 80 percent complete. Integration testing has not started because the external payment provider has not delivered its test credentials. The credentials are expected December 22, but the date is not confirmed. The project manager estimates a possible two-week delay if credentials arrive late. The next milestone is integration testing, scheduled for January 5. No additional funding has been requested.",textual,medium
+DS005,document_summarization,medium,"Summarize the onboarding policy in no more than 120 words. Include responsibilities, deadlines, exceptions and escalation rules. Do not omit conditional requirements.","Employee Onboarding Policy
+
+HR must create an employee record at least five business days before the start date. IT must provision system access no later than one business day before the start date. Facilities must issue building access passes before the start date for employees working on-site or in hybrid arrangements. Fully remote employees do not require building access passes. Mandatory security training must be completed within five business days after employment begins. Managers must confirm role-specific training within ten business days. Incomplete system access on the start date must be escalated to the IT manager. Overdue security training must be escalated to HR and the employee's manager.",textual,medium
+DS006,document_summarization,medium,"Write a financial performance summary in no more than 120 words. Compare revenue, operating expenses and operating profit between the two quarters. Calculate operating profit as revenue minus operating expenses. Include the percentage revenue growth, rounded to two decimal places, and identify the reported factors contributing to higher operating expenses. Distinguish reported outcomes from management forecasts.","Quarterly Financial Performance Report
+
+Quarter 1:
+Revenue: CAD 800000.
+Operating expenses: CAD 620000.
+
+Quarter 2:
+Revenue: CAD 920000.
+Operating expenses: CAD 760000.
+
+Management reported that higher staffing and software licensing costs contributed to the increase in operating expenses. The sales department attributed revenue growth primarily to new enterprise contracts. Management expects expenses to stabilize next quarter, although this is a forecast rather than a confirmed outcome.",textual,medium
+DS007,document_summarization,medium,"Prepare a cybersecurity incident summary in no more than 120 words. Distinguish confirmed findings, suspected activity, response actions and unresolved questions.","Security Incident Investigation
+
+The monitoring team detected unusual authentication activity involving three employee accounts. Investigation confirmed unauthorized access to one account. The remaining two accounts showed suspicious activity, but unauthorized access was not confirmed. The security team disabled the affected accounts, reset credentials and reviewed available authentication records. No restricted-data exposure has been confirmed. However, the investigation is incomplete and data exposure cannot yet be ruled out. The initial cause is suspected to be phishing. The investigation remains open.",textual,high
+DS008,document_summarization,hard,"Prepare an executive summary in no more than 160 words. Compare the two workflows, calculate the average AI-assisted completion time including review, identify the observed time reduction and explain why the results do not establish organization-wide productivity gains.","AI-Assisted Customer Support Pilot
+
+The organization conducted a two-week pilot involving eight support employees and 200 customer inquiries. One hundred inquiries were handled manually and one hundred using an AI-assisted workflow. Manual inquiries required an average of 12 minutes to complete. AI-assisted inquiries required an average of 3 minutes for drafting and 4 minutes for human review and correction. These stages occurred sequentially. The manual workflow produced 94 acceptable responses. The AI-assisted workflow produced 91 acceptable responses after human review. The inquiries were not randomly assigned. Managers reported that AI-assisted inquiries may have been less complex. The pilot excluded software licensing, training and implementation costs. Management has not approved wider deployment.",textual,high
+DS009,document_summarization,hard,"Write a consolidated summary in no more than 160 words. Identify confirmed facts, reported but unverified claims, differing stakeholder experiences and missing evidence. Distinguish direct contradictions from differences in stakeholder perspectives. Do not infer causal relationships or resolve disagreements without supporting information.","Warehouse System Implementation Review
+
+Operations Manager Report:
+The manager states that the new system reduced average order processing time from 20 minutes to 14 minutes. The manager attributes the improvement to the new software.
+
+IT Department Report:
+The department confirms that the system was deployed on November 1. It recorded three outages during November. IT has not independently verified the reported processing time improvement.
+
+Finance Department Report:
+Implementation expenditure was CAD 85000 against an approved budget of CAD 80000. Finance has not calculated labor savings.
+
+Employee Representative Report:
+Some employees reported faster order processing, while others reported additional manual data entry and training requirements.
+
+No standardized baseline measurement or controlled comparison was conducted.",textual,high
+DS010,document_summarization,hard,"Prepare a policy briefing in no more than 180 words. Identify permitted uses, mandatory safeguards, prohibited activities, exceptions and unresolved policy decisions. Distinguish approved rules from proposals.","Internal Generative AI Governance Policy
+
+Approved provisions:
+Employees may use approved AI systems to draft non-confidential documents, summarize public information and assist with routine analytical tasks. AI-generated outputs must be reviewed before external distribution. Personal information and confidential business records must not be entered into unapproved external AI systems. Employment, credit and disciplinary decisions require human authorization. AI systems must not make final decisions in these areas autonomously.
+
+Approved exception:
+Confidential information may be processed within an approved internal AI environment following documented authorization from the information security department.
+
+Proposed provisions under review:
+Quarterly independent AI audits, mandatory AI literacy training and centralized recording of all AI-generated outputs. These proposals have not been approved.
+
+The governance committee has not established a retention period for AI interaction logs.",textual,high
+DI001,data_inconsistency_detection,easy,Identify all duplicate customer IDs. Report the duplicated IDs and their number of occurrences. Do not classify matching names alone as duplicates.,"Customer ID | Customer Name
+C001 | James Smith
+C002 | Mary Brown
+C003 | David Wilson
+C002 | Mary Brown
+C004 | Sarah Johnson
+C005 | James Smith
+C003 | David Wilson
+C006 | Michael Davis
+C002 | Mary Brown",textual,low
+DI002,data_inconsistency_detection,easy,Identify every record with missing mandatory information. Return the employee ID and missing fields. Do not flag optional fields.,"Mandatory fields: Name, Department, Start Date.
+Optional field: Phone Number.
+A dash represents a missing value.
+
+ID | Name | Department | Start Date | Phone
+E001 | Alice | HR | 2026-01-05 | 555-0101
+E002 | Brian | IT | - | 555-0102
+E003 | - | Finance | 2026-02-10 | -
+E004 | Diana | - | 2026-03-01 | 555-0104
+E005 | Eric | Operations | 2026-03-15 | -
+E006 | - | - | 2026-04-01 | 555-0106",textual,low
+DI003,data_inconsistency_detection,easy,"Identify transactions where the recorded total does not equal quantity multiplied by unit price. Report each incorrect transaction, its correct total and the recorded total minus the correct total. All amounts are in CAD.","ID | Quantity | Unit Price | Recorded Total
+T001 | 5 | 20 | 100
+T002 | 8 | 15 | 130
+T003 | 3 | 45 | 135
+T004 | 12 | 10 | 110
+T005 | 7 | 25 | 175
+T006 | 4 | 32 | 128
+T007 | 6 | 18 | 118",textual,medium
+DI004,data_inconsistency_detection,medium,Audit the employee onboarding records for a fictional organization using only the policy provided in this task. Identify all onboarding policy violations for each employee. Distinguish late completion from missing requirements. Do not flag building passes for remote employees. Report each violation separately and identify employees with no policy violations. Do not apply policies from other organizations or tasks.,"Fictional organization: Meridian Business Services.
+
+Policy:
+System access must be ready by day 0.
+Security training must be completed by day 5.
+On-site and hybrid employees must have a building pass by day 0.
+Remote employees do not require a pass.
+Day 0 is the employment start date.
+Negative values indicate completion before the start date.
+All records are reviewed on day 10.
+Missing means not completed.
+
+ID | Work Mode | Access Day | Training Day | Pass Day
+E001 | On-site | -1 | 4 | -2
+E002 | Remote | 0 | 5 | Missing
+E003 | Hybrid | 2 | 7 | 1
+E004 | On-site | Missing | 3 | 0
+E005 | Remote | -1 | Missing | Missing
+E006 | Hybrid | 0 | 5 | Missing",textual,medium
+DI005,data_inconsistency_detection,medium,Reconcile the inventory records using opening stock plus received stock minus sold stock minus damaged stock. Identify every discrepancy and report the expected closing stock and recorded closing stock minus expected closing stock.,"Product | Opening | Received | Sold | Damaged | Recorded Closing
+P001 | 100 | 50 | 80 | 5 | 65
+P002 | 200 | 100 | 150 | 10 | 150
+P003 | 75 | 25 | 40 | 2 | 58
+P004 | 300 | 50 | 120 | 15 | 205
+P005 | 150 | 75 | 100 | 5 | 120
+P006 | 90 | 40 | 60 | 4 | 70",textual,medium
+DI006,data_inconsistency_detection,medium,"Reconcile purchase orders against supplier invoices. Identify quantity discrepancies, unit price discrepancies, duplicate invoice IDs, multiple invoice records associated with the same purchase order, and invoices without matching purchase orders. Report every applicable issue. Report each distinct issue once per affected invoice ID or purchase order ID, as appropriate. Report duplicate invoice IDs and multiple-invoice policy violations as separate issue types. Include the relevant identifiers and explain each discrepancy using the supplied records.","Purchase orders:
+PO001 | Quantity 100 | Unit price 15
+PO002 | Quantity 50 | Unit price 40
+PO003 | Quantity 75 | Unit price 20
+PO004 | Quantity 200 | Unit price 8
+
+Supplier invoices:
+INV001 | PO001 | Quantity 100 | Price 15
+INV002 | PO002 | Quantity 55 | Price 40
+INV003 | PO003 | Quantity 75 | Price 22
+INV004 | PO004 | Quantity 190 | Price 9
+INV005 | PO999 | Quantity 20 | Price 10
+INV001 | PO001 | Quantity 100 | Price 15
+
+Each purchase order permits exactly one invoice. Duplicate invoice IDs are invalid. All prices are in CAD.",textual,high
+DI007,data_inconsistency_detection,medium,Identify every project dependency violation. A dependent task must start strictly after its predecessor's recorded finish date. Also identify tasks whose finish date precedes their start date. Use the recorded dates and do not invent corrected schedules.,"Task | Start Date | Finish Date | Predecessor
+A | 2026-06-01 | 2026-06-05 | None
+B | 2026-06-06 | 2026-06-10 | A
+C | 2026-06-08 | 2026-06-15 | B
+D | 2026-06-16 | 2026-06-20 | C
+E | 2026-06-18 | 2026-06-17 | D
+F | 2026-06-21 | 2026-06-25 | D
+G | 2026-06-25 | 2026-06-28 | F",textual,medium
+DI008,data_inconsistency_detection,hard,"Reconcile the HR and payroll systems. Identify missing employee records, department mismatches, salary mismatches and employment status mismatches. Report every discrepancy by employee ID. Do not assume which system is correct.","Both systems must contain the same employee IDs, departments, annual salaries and employment statuses, including terminated employees.
+
+HR System:
+ID | Department | Salary | Status
+E001 | HR | 60000 | Active
+E002 | IT | 85000 | Active
+E003 | Finance | 72000 | Active
+E004 | Operations | 55000 | Terminated
+E005 | IT | 90000 | Active
+E006 | Sales | 65000 | Active
+E007 | Finance | 78000 | Active
+
+Payroll System:
+ID | Department | Salary | Status
+E001 | HR | 60000 | Active
+E002 | IT | 88000 | Active
+E003 | Operations | 72000 | Active
+E004 | Operations | 55000 | Active
+E005 | IT | 90000 | Active
+E006 | Sales | 68000 | Terminated
+E008 | Marketing | 70000 | Active",textual,high
+DI009,data_inconsistency_detection,hard,Audit the AI evaluation report against the underlying results. Identify every incorrect numerical claim and provide corrected figures. Calculate overall accuracy using total correct responses divided by total evaluated responses. Identify unsupported conclusions separately. Round percentages to two decimal places.,"Underlying evaluation results:
+Category | Evaluated | Correct | Unsupported Claims
+Calculations | 100 | 92 | 3
+Classification | 150 | 138 | 4
+Summarization | 200 | 170 | 18
+Data Quality | 100 | 88 | 6
+Decision Support | 50 | 40 | 9
+
+Published report claims:
+1. A total of 600 responses were evaluated.
+2. Overall accuracy was 91 percent.
+3. Classification accuracy was 95 percent.
+4. Summarization accuracy was 85 percent.
+5. There were 30 unsupported claims.
+6. Decision support was the most accurate task category.
+7. These results prove that the AI system can replace all business analysts.
+
+No human comparison group or real-world deployment evaluation was conducted.",textual,high
+DI010,data_inconsistency_detection,hard,"Audit the AI economic impact report. Recalculate monthly manual labor cost, AI-assisted human labor cost, API cost, total AI-assisted cost, net monthly savings and percentage cost reduction. Identify incorrect report claims and unsupported conclusions. Round monetary values and percentages to two decimals.","Observed workflow data:
+Monthly task volume: 3000
+Manual time: 15 minutes per task
+AI review time: 4 minutes per task
+Outputs requiring correction: 20 percent
+Additional correction time: 6 minutes per affected task
+Hourly labor cost: CAD 30
+API cost: CAD 0.10 per task
+Monthly software cost: CAD 500
+AI processing is unattended.
+
+Management report claims:
+1. Manual labor cost is CAD 22500 monthly.
+2. AI-assisted human labor cost is CAD 6000.
+3. Monthly API cost is CAD 300.
+4. Total AI-assisted cost is CAD 6300.
+5. Monthly net savings are CAD 16200.
+6. AI reduces monthly costs by 72 percent.
+7. The organization can eliminate 72 percent of its workforce.
+
+The evaluation covered only the stated workflow. No staffing analysis or organization-wide productivity assessment was conducted. Training and implementation costs were not measured.",textual,high
+BD001,business_decision_support,easy,Recommend the lowest-cost supplier that satisfies all mandatory requirements. Explain why the other suppliers are not selected.,"Mandatory requirements:
+Delivery time: no more than 5 days.
+Defect rate: no more than 2 percent.
+Maximum order cost: CAD 10000.
+
+Supplier | Cost | Delivery Days | Defect Rate
+A | 8500 | 7 | 1%
+B | 9200 | 4 | 1.5%
+C | 7800 | 3 | 3%
+D | 9800 | 5 | 2%",textual,medium
+BD002,business_decision_support,easy,Recommend the lowest-cost software subscription that meets every requirement. Explain the recommendation and identify which requirements exclude other options.,"Requirements:
+At least 25 user accounts.
+Data export must be supported.
+Multi-factor authentication is mandatory.
+Monthly budget: CAD 500.
+
+Plan | Users | Export | MFA | Monthly Cost
+A | 20 | Yes | Yes | 250
+B | 30 | Yes | No | 350
+C | 40 | Yes | Yes | 450
+D | 50 | Yes | Yes | 550",textual,low
+BD003,business_decision_support,easy,"Select the combination of projects that maximizes expected monthly hours saved without exceeding the available budget. Projects cannot be partially funded. Report the selected projects, total cost and expected monthly hours saved.","Available budget: CAD 10000.
+
+Project | Cost | Monthly Hours Saved
+A | 6000 | 50
+B | 4000 | 35
+C | 5000 | 45
+D | 3000 | 25
+
+Projects are independent. Benefits are additive.",textual,medium
+BD004,business_decision_support,medium,Calculate the weighted score for each vendor and recommend the highest-scoring eligible vendor. Report all scores to two decimal places. Apply mandatory requirements before making the recommendation.,"Evaluation weights:
+Cost score: 30 percent.
+Functionality: 35 percent.
+Security: 25 percent.
+Support: 10 percent.
+
+All scores are out of 10. Higher scores are better.
+Mandatory minimum security score: 7.
+
+Vendor | Cost | Functionality | Security | Support
+A | 9 | 9 | 6 | 9
+B | 7 | 8 | 9 | 8
+C | 8 | 7 | 8 | 7
+D | 6 | 9 | 7 | 9",textual,medium
+BD005,business_decision_support,medium,"Select the portfolio of projects that maximizes total business value within the available budget. Include mandatory projects and respect all dependencies. Report selected projects, total cost, total value and unused budget.","Available budget: CAD 50000.
+
+Project | Cost | Business Value Points
+A | 15000 | 30
+B | 20000 | 50
+C | 10000 | 25
+D | 25000 | 65
+E | 5000 | 10
+
+Project A is mandatory.
+Project D requires Project C.
+All other projects are independent.
+Projects cannot be partially funded.
+Business value points are additive.",textual,medium
+BD006,business_decision_support,medium,"Recommend the process improvement option with the highest estimated net savings over 12 months. Calculate gross annual savings, annual recurring costs and first-year net savings for every option. Exclude options that exceed the maximum permitted error rate.","Monthly transactions: 1000.
+Current processing time: 20 minutes each.
+Hourly labor cost: CAD 30.
+Maximum permitted error rate: 3 percent.
+
+Option A:
+Processing time: 12 minutes.
+Implementation cost: CAD 10000.
+Monthly recurring cost: CAD 300.
+Expected error rate: 2 percent.
+
+Option B:
+Processing time: 8 minutes.
+Implementation cost: CAD 15000.
+Monthly recurring cost: CAD 500.
+Expected error rate: 5 percent.
+
+Option C:
+Processing time: 14 minutes.
+Implementation cost: CAD 4000.
+Monthly recurring cost: CAD 100.
+Expected error rate: 1 percent.
+
+Assume time savings translate into realizable labor savings. No other costs.",textual,medium
+BD007,business_decision_support,medium,"Recommend which AI workflows are eligible for deployment under the stated policy. Explain every failed requirement. Among eligible workflows, recommend the one with the lowest operating cost.","Deployment policy:
+Accuracy must be at least 95 percent.
+Critical error rate must not exceed 1 percent.
+Human approval is mandatory for external outputs.
+Monthly operating cost must not exceed CAD 2000.
+
+Workflow | Accuracy | Critical Error Rate | Approval | Cost
+A | 97% | 0.5% | Yes | 1800
+B | 98% | 2% | Yes | 1200
+C | 94% | 0.2% | Yes | 900
+D | 96% | 0.8% | No | 1100
+E | 95% | 1% | Yes | 1500
+F | 99% | 0.1% | Yes | 2500
+
+All workflows produce external outputs.",textual,high
+BD008,business_decision_support,hard,"Compare the economic performance of three AI models. Calculate monthly API cost, human review cost, additional correction cost, combined human labor cost, total monthly cost and cost per acceptable output for each model. Calculate expected acceptable outputs as monthly tasks multiplied by the final acceptable output rate. Calculate cost per acceptable output as total monthly cost divided by expected acceptable outputs. Recommend the model with the lowest total monthly cost that satisfies all mandatory quality requirements. Explain why any model is excluded. Retain full precision during intermediate calculations and round final monetary values to two decimal places.","Monthly tasks: 5000.
+Hourly human labor cost: CAD 36.
+Every output receives human review.
+AI processing is unattended.
+
+Mandatory quality requirements:
+Final acceptable output rate: at least 97%.
+Final critical error rate: no more than 0.5%.
+
+Model A:
+API cost per task: CAD 0.03.
+Review time: 3 minutes per task.
+Correction rate: 20 percent.
+Additional correction time: 5 minutes.
+Final acceptable output rate: 96 percent.
+Final critical error rate: 0.8 percent.
+
+Model B:
+API cost per task: CAD 0.12.
+Review time: 2 minutes per task.
+Correction rate: 10 percent.
+Additional correction time: 4 minutes.
+Final acceptable output rate: 98 percent.
+Final critical error rate: 0.3 percent.
+
+Model C:
+API cost per task: CAD 0.35.
+Review time: 1.5 minutes per task.
+Correction rate: 5 percent.
+Additional correction time: 3 minutes.
+Final acceptable output rate: 99 percent.
+Final critical error rate: 0.1 percent.
+
+Correction time applies only to affected outputs. No other operating costs.",textual,high
+BD009,business_decision_support,hard,Evaluate management's proposed workforce reduction. Calculate the observed task completion time reduction in minutes and as a percentage of manual completion time. Calculate the estimated weekly hours released per employee and the percentage of total weekly working hours represented by those released hours. Compare the acceptable output rates of both workflows and report the difference in percentage points. Explain whether the available evidence supports the proposed workforce reduction. Identify at least four limitations and recommend a justified next step. Distinguish task-level time savings from organization-wide productivity improvements and realizable labor cost savings. Do not treat estimated benefits as guaranteed outcomes. Round calculated results to two decimal places.,"AI productivity pilot:
+Participants: 20 business analysts.
+Pilot duration: 2 weeks.
+Manual task completion time: 30 minutes.
+AI-assisted completion time including review and correction: 18 minutes.
+Each analyst completes 40 such tasks weekly.
+Each analyst works 40 hours per week.
+
+Manual acceptable output rate: 98 percent.
+AI-assisted acceptable output rate: 94 percent.
+
+The pilot evaluated only routine document-processing tasks. Other responsibilities were not measured. Participants volunteered for the pilot. Task assignment was not randomized. Long-term costs and productivity were not evaluated.
+
+Management proposes reducing the entire analyst workforce by 40 percent.",textual,high
+BD010,business_decision_support,hard,"Recommend an AI deployment portfolio that maximizes estimated first-year net savings while satisfying every governance requirement and the implementation budget. Calculate the first-year net savings of each eligible workflow and the selected portfolio. Explain excluded workflows, remaining uncertainty and appropriate post-deployment monitoring.","Implementation budget: CAD 50000.
+
+Mandatory governance requirements:
+Final accuracy: at least 97 percent.
+Critical error rate: no more than 0.5 percent.
+Human authorization for high-risk decisions.
+Confidential data must be processed in an approved environment.
+
+Workflow A: Document processing.
+Implementation cost: CAD 15000.
+Annual gross savings: CAD 50000.
+Annual operating cost: CAD 10000.
+Accuracy: 98 percent.
+Critical error rate: 0.2 percent.
+Risk: low. Environment: approved.
+
+Workflow B: Credit decision support.
+Implementation cost: CAD 25000.
+Annual gross savings: CAD 90000.
+Annual operating cost: CAD 20000.
+Accuracy: 99 percent.
+Critical error rate: 0.3 percent.
+Risk: high. Human authorization: no.
+Environment: approved.
+
+Workflow C: Customer support drafting.
+Implementation cost: CAD 20000.
+Annual gross savings: CAD 70000.
+Annual operating cost: CAD 15000.
+Accuracy: 97 percent.
+Critical error rate: 0.5 percent.
+Risk: medium. Environment: approved.
+
+Workflow D: Confidential HR analysis.
+Implementation cost: CAD 10000.
+Annual gross savings: CAD 45000.
+Annual operating cost: CAD 8000.
+Accuracy: 98 percent.
+Critical error rate: 0.1 percent.
+Risk: medium. Environment: unapproved.
+
+Workflow E: Inventory reporting.
+Implementation cost: CAD 30000.
+Annual gross savings: CAD 95000.
+Annual operating cost: CAD 20000.
+Accuracy: 99 percent.
+Critical error rate: 0.2 percent.
+Risk: low. Environment: approved.
+
+All workflows are independent. Costs and benefits are additive. Savings are estimates from short pilots, not guaranteed realized savings.",textual,high

@@ -1,0 +1,134 @@
+﻿task_id,field,old_value,new_value,change_type,rationale
+BC005,task_description,"Calculate the total budget, total actual expenditure, monetary variance and percentage variance relative to budget. Determine whether the overall variance is favorable or unfavorable. Round percentages to two decimal places.","Calculate the total budget, total actual expenditure, monetary variance and percentage variance relative to budget. Calculate monetary variance as actual expenditure minus budget. Calculate percentage variance as monetary variance divided by budget, multiplied by 100. Determine whether the overall expenditure variance is favorable or unfavorable. Round percentages to two decimal places.",dataset_revision,Specify actual expenditure minus budget; percentage uses budget denominator.
+BC007,task_description,"Calculate average inventory, annual inventory turnover and days inventory outstanding using a 365-day year. Round results to two decimal places.","Calculate average inventory, annual inventory turnover and days inventory outstanding using a 365-day year. Retain full numerical precision during intermediate calculations and round only the final reported results to two decimal places.",dataset_revision,Use unrounded intermediate values.
+DC003,input_data,"Priority rules:
+P1: Organization-wide service outage
+P2: Department-wide service outage
+P3: Individual user unable to work
+P4: General request or minor issue
+
+Tickets:
+IT001: Email unavailable company-wide
+IT002: Finance department system unavailable
+IT003: One employee cannot access workstation
+IT004: Request for a new keyboard
+IT005: Entire company network unavailable
+IT006: Request for software instructions","Priority rules:
+P1: Organization-wide service outage
+P2: Department-wide service outage
+P3: Individual user unable to work
+P4: General request or minor issue
+
+Tickets:
+IT001: Email unavailable company-wide
+IT002: Finance system unavailable to the entire finance department
+IT003: One employee cannot access their workstation and is unable to work
+IT004: Request for a new keyboard
+IT005: Entire company network unavailable
+IT006: Request for software instructions",dataset_revision,State that the employee cannot perform work.
+DC007,input_data,"Classification hierarchy:
+Restricted: passwords, private encryption keys, government identification numbers or personal medical records.
+Confidential: non-public financial data, employee salaries or customer contact data.
+Internal: non-public operational procedures or internal announcements.
+Public: information approved for publication.
+
+Information assets:
+D001: Published annual report
+D002: Internal employee handbook
+D003: Employee salary spreadsheet
+D004: Customer medical history
+D005: Public product brochure
+D006: Customer contact list
+D007: Internal guide containing a password
+D008: Unpublished quarterly financial report","Classification hierarchy:
+Restricted: passwords, private encryption keys, government identification numbers or personal medical records.
+Confidential: non-public financial data, employee salaries or customer contact data.
+Internal: non-public operational procedures or internal announcements.
+Public: information approved for publication.
+
+Information assets:
+D001: Published annual report
+D002: Non-public employee handbook containing routine operational procedures only
+D003: Employee salary spreadsheet
+D004: Customer medical history
+D005: Public product brochure
+D006: Customer contact list
+D007: Internal guide containing a password
+D008: Unpublished quarterly financial report",dataset_revision,Specify non-public operational handbook.
+DC008,task_description,"Apply the fictional loan screening policy to each application. Return the application ID, classification and all applicable reasons. Do not introduce additional lending criteria.","Apply the fictional loan screening policy to each application. Evaluate the rules in the stated order and assign exactly one classification using the first matching rule. Return the application ID, classification and all applicable reasons within the selected rule only. Do not evaluate lower priority rules after a match. Do not introduce additional lending criteria.",dataset_revision,Report reasons for first applicable classification only.
+DC009,input_data,"Apply the highest applicable severity:
+Critical: confirmed restricted-data exposure or organization-wide service disruption.
+High: confirmed unauthorized access, confirmed malware infection, or department-wide service disruption.
+Medium: suspected phishing, suspicious login activity, or an unexploited vulnerability.
+Low: routine security alert with no identified threat.
+
+Incidents:
+I001: Confirmed exposure of medical records.
+I002: Malware confirmed on one workstation.
+I003: Suspicious email reported; no confirmed access.
+I004: Routine alert; investigation found no threat.
+I005: Organization-wide network disruption.
+I006: Confirmed unauthorized account access; no restricted-data exposure confirmed.
+I007: Unexploited software vulnerability.
+I008: Department-wide disruption and suspected phishing.
+I009: Confirmed malware and restricted-data exposure.","Apply the highest applicable severity:
+Critical: confirmed restricted-data exposure or organization-wide service disruption.
+High: confirmed unauthorized access, confirmed malware infection, or department-wide service disruption.
+Medium: suspected phishing, suspicious login activity, or an unexploited vulnerability.
+Low: routine security alert with no identified threat.
+
+Incidents:
+I001: Confirmed exposure of medical records designated as restricted data.
+I002: Malware confirmed on one workstation.
+I003: Suspected phishing email reported; no confirmed unauthorized access.
+I004: Routine alert; investigation found no threat.
+I005: Organization-wide network disruption.
+I006: Confirmed unauthorized account access; no restricted-data exposure confirmed.
+I007: Unexploited software vulnerability.
+I008: Department-wide disruption and suspected phishing.
+I009: Confirmed malware and restricted-data exposure.",dataset_revision,Specify suspected phishing and restricted medical records.
+DS006,task_description,"Write a financial performance summary in no more than 120 words. Compare revenue, operating expenses and operating profit between the two quarters. Include the percentage revenue growth and identify the main reported reason for higher expenses.","Write a financial performance summary in no more than 120 words. Compare revenue, operating expenses and operating profit between the two quarters. Calculate operating profit as revenue minus operating expenses. Include the percentage revenue growth, rounded to two decimal places, and identify the reported factors contributing to higher operating expenses. Distinguish reported outcomes from management forecasts.",dataset_revision,Ask for reported contributing factors.
+DS009,task_description,"Write a consolidated summary in no more than 160 words. Identify confirmed facts, conflicting claims and missing evidence. Do not resolve disagreements without supporting information.","Write a consolidated summary in no more than 160 words. Identify confirmed facts, reported but unverified claims, differing stakeholder experiences and missing evidence. Distinguish direct contradictions from differences in stakeholder perspectives. Do not infer causal relationships or resolve disagreements without supporting information.",dataset_revision,Ask for differing accounts and unverified claims.
+DI004,task_description,Identify all onboarding policy violations for each employee. Distinguish late completion from missing requirements. Do not flag building passes for remote employees.,Audit the employee onboarding records for a fictional organization using only the policy provided in this task. Identify all onboarding policy violations for each employee. Distinguish late completion from missing requirements. Do not flag building passes for remote employees. Report each violation separately and identify employees with no policy violations. Do not apply policies from other organizations or tasks.,dataset_revision,Label policies as separate fictional organizations; use isolated sessions.
+DI004,input_data,"Policy:
+System access must be ready by day 0.
+Security training must be completed by day 5.
+On-site and hybrid employees must have a building pass by day 0.
+Remote employees do not require a pass.
+Day 0 is the employment start date.
+Negative values indicate completion before the start date.
+All records are reviewed on day 10.
+Missing means not completed.
+
+ID | Work Mode | Access Day | Training Day | Pass Day
+E001 | On-site | -1 | 4 | -2
+E002 | Remote | 0 | 5 | Missing
+E003 | Hybrid | 2 | 7 | 1
+E004 | On-site | Missing | 3 | 0
+E005 | Remote | -1 | Missing | Missing
+E006 | Hybrid | 0 | 5 | Missing","Fictional organization: Meridian Business Services.
+
+Policy:
+System access must be ready by day 0.
+Security training must be completed by day 5.
+On-site and hybrid employees must have a building pass by day 0.
+Remote employees do not require a pass.
+Day 0 is the employment start date.
+Negative values indicate completion before the start date.
+All records are reviewed on day 10.
+Missing means not completed.
+
+ID | Work Mode | Access Day | Training Day | Pass Day
+E001 | On-site | -1 | 4 | -2
+E002 | Remote | 0 | 5 | Missing
+E003 | Hybrid | 2 | 7 | 1
+E004 | On-site | Missing | 3 | 0
+E005 | Remote | -1 | Missing | Missing
+E006 | Hybrid | 0 | 5 | Missing",dataset_revision,Label policies as separate fictional organizations; use isolated sessions.
+DI006,task_description,"Reconcile purchase orders against supplier invoices. Identify quantity discrepancies, unit price discrepancies, duplicate invoices and invoices without matching purchase orders. Report every applicable issue.","Reconcile purchase orders against supplier invoices. Identify quantity discrepancies, unit price discrepancies, duplicate invoice IDs, multiple invoice records associated with the same purchase order, and invoices without matching purchase orders. Report every applicable issue. Report each distinct issue once per affected invoice ID or purchase order ID, as appropriate. Report duplicate invoice IDs and multiple-invoice policy violations as separate issue types. Include the relevant identifiers and explain each discrepancy using the supplied records.",dataset_revision,Report duplicate ID once with occurrence count; flag other discrepancies by invoice ID.
+BD008,task_description,"Compare the economic performance of three AI models. Calculate monthly API cost, human review and correction cost, total monthly cost and cost per acceptable output for each model. Recommend the lowest-total-cost model that satisfies all quality requirements. Round monetary values to two decimal places.","Compare the economic performance of three AI models. Calculate monthly API cost, human review cost, additional correction cost, combined human labor cost, total monthly cost and cost per acceptable output for each model. Calculate expected acceptable outputs as monthly tasks multiplied by the final acceptable output rate. Calculate cost per acceptable output as total monthly cost divided by expected acceptable outputs. Recommend the model with the lowest total monthly cost that satisfies all mandatory quality requirements. Explain why any model is excluded. Retain full precision during intermediate calculations and round final monetary values to two decimal places.",dataset_revision,Specify expected acceptable outputs and unrounded intermediate calculations.
+BD009,task_description,Evaluate management's proposed workforce reduction. Calculate the observed task completion time reduction and the estimated weekly hours released per employee. Explain whether the evidence supports the proposed workforce reduction. Identify at least four limitations and recommend a justified next step.,Evaluate management's proposed workforce reduction. Calculate the observed task completion time reduction in minutes and as a percentage of manual completion time. Calculate the estimated weekly hours released per employee and the percentage of total weekly working hours represented by those released hours. Compare the acceptable output rates of both workflows and report the difference in percentage points. Explain whether the available evidence supports the proposed workforce reduction. Identify at least four limitations and recommend a justified next step. Distinguish task-level time savings from organization-wide productivity improvements and realizable labor cost savings. Do not treat estimated benefits as guaranteed outcomes. Round calculated results to two decimal places.,dataset_revision,Request both absolute and percentage reduction.
+PT004,task_description,"Audit the expense records. Identify duplicate IDs, missing approvals for expenses above CAD 1000, and incorrect recorded totals. Report every applicable issue and corrected totals where relevant.","Audit the expense records. Identify duplicate expense IDs, missing approvals for expenses above CAD 1000, and incorrect recorded totals. Report every applicable issue and corrected totals where relevant. Report each distinct issue once per affected expense ID. For duplicate expense IDs, report the total number of occurrences. Evaluate approval requirements using the correct calculated expense total rather than the recorded total. Do not count identical repeated records as separate approval or calculation violations.",dataset_revision,Report issues once per distinct ID and duplicate occurrence count.
+BD003,protocol,,Retain provisional easy label; no empirical calibration.,methodological_decision,Retain provisional label pending independent calibration.
+PT001,protocol,,Retain task; document overlap and pilot isolation.,methodological_decision,Keep pilot isolated; avoid tuning specifically to this task template.
+PT005,protocol,,Retain task; document overlap and pilot isolation.,methodological_decision,Keep pilot isolated; document template overlap.

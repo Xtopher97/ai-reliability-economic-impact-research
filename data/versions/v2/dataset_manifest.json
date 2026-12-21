@@ -1,0 +1,108 @@
+{
+    "project": "AI Reliability Research",
+    "dataset_version": "2.0",
+    "frozen_at_utc": "2026-12-21T21:09:10.213476+00:00",
+    "status": "DATASET_CONTENT_FROZEN",
+    "record_counts": {
+        "research_tasks": 50,
+        "pilot_tasks": 5,
+        "total_tasks": 55,
+        "quality_review_records": 55,
+        "change_log_records": 17
+    },
+    "environment": {
+        "python_version": "3.13.4",
+        "pandas_version": "3.1.2",
+        "operating_system": "Windows-11-10.0.26200-SP0"
+    },
+    "validation": {
+        "structural_validation": "PASSED",
+        "content_validation": "PASSED"
+    },
+    "remaining_verification": [
+        "Reference answer verification",
+        "Evaluation rubric verification",
+        "Experimental fairness during pilot",
+        "Scoring reliability"
+    ],
+    "methodological_limitations": [
+        "AI-assisted synthetic dataset development",
+        "Provisional difficulty classifications",
+        "Conceptual overlap between some pilot and research tasks",
+        "Researcher familiarity with dataset structure"
+    ],
+    "files": {
+        "content_validation_report.json": {
+            "sha256": "5d41b86e78517601a8996593cf09ac8cbcc2b6e0a36990b64edae3ca82e29b61",
+            "size_bytes": 13784
+        },
+        "dataset_change_log.csv": {
+            "sha256": "e94f969171163f99375ecc411858316a12c2798a3659501e229082502f5d398f",
+            "size_bytes": 14086
+        },
+        "dataset_quality_review_final.csv": {
+            "sha256": "1db65e06d5be884dcb82b6385a533fdfec6b2da7ae438e7dd37c6f4be54a3bf0",
+            "size_bytes": 76892
+        },
+        "dataset_quality_summary.json": {
+            "sha256": "4132d0e4be9b6f6f8121505f8b20026ee4dad7ed29f20eb06bfb91e26b76a569",
+            "size_bytes": 1258
+        },
+        "dataset_validation_report.json": {
+            "sha256": "470f74c4823d0d381aaf8b90560876c2288de18a9702476295c600262f8c669e",
+            "size_bytes": 6342
+        },
+        "generate_dataset.py": {
+            "sha256": "f152d618eff4e0d8715bd01eebee4e9d117fccadee9ef22d7741b6a3d4cf2176",
+            "size_bytes": 5890
+        },
+        "pilot_tasks.csv": {
+            "sha256": "ad4deede18585ba986672a01e54f21f9917adc3662a8469afb54ff373e7a4a30",
+            "size_bytes": 4144
+        },
+        "research_protocol.md": {
+            "sha256": "f644ac9d0ed8e8e7d5193e6978f57404c28abf92fce53da20459c6ede27c2bd3",
+            "size_bytes": 9387
+        },
+        "research_tasks.csv": {
+            "sha256": "851d859b34624e938ee2c12f438fb00fb7f69433eb14eb9f6019a0fa2994012f",
+            "size_bytes": 38465
+        },
+        "task_bank/__init__.py": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size_bytes": 0
+        },
+        "task_bank/business_calculations.py": {
+            "sha256": "905625e1e2f1862bbfc8af025f73691066770c22f8d6055da390ca401da4bd4b",
+            "size_bytes": 8038
+        },
+        "task_bank/business_decision_support.py": {
+            "sha256": "3890074054c0008657c54b3a74a380b340829f541a991b8a53416d65e8bb034c",
+            "size_bytes": 15973
+        },
+        "task_bank/data_classification.py": {
+            "sha256": "aafed6e1e34189fe8fa27877bdcb751760ffb3bc6a955a37aac76e7623fbdb37",
+            "size_bytes": 13431
+        },
+        "task_bank/data_inconsistency.py": {
+            "sha256": "ad1e23f3c0c7c6b44b306da30f630022859a92f113674b6dfb34ceaa508344e7",
+            "size_bytes": 13846
+        },
+        "task_bank/document_summarization.py": {
+            "sha256": "50d528139d1de44090b33755861414eb9a2093aee3b1400158ca5f822540bea5",
+            "size_bytes": 15087
+        },
+        "task_bank/pilot_tasks.py": {
+            "sha256": "b3df3879141294ab55e60c3c0c7d4042e370cfb383fa9017b41b6b99be596ef7",
+            "size_bytes": 7814
+        },
+        "validate_content.py": {
+            "sha256": "d82b6b3d0afb4436d3d5179193cdaccff8e875cd65d3188c79c4c12d640dc61f",
+            "size_bytes": 11209
+        },
+        "validate_dataset.py": {
+            "sha256": "d3c2c067c4ae9c95401c001a08a2bfea9a0f3a9573bc71820506ae975ce9d7bc",
+            "size_bytes": 11651
+        }
+    }
+}

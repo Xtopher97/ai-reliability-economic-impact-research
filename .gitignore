@@ -1,0 +1,64 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.vscode/
+# API keys and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# AI assistant configurations
+.agents/
+.claude/
+.codex/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Development backups
+backups/
+*.zip
+*.tmp
+*.lock
+
+# Personal research responses
+data/human_baseline.csv
+data/baseline_sessions/
+data/pilot_baseline/
+tests/sandbox/
+
+# Experimental responses
+results/pilot/
+results/raw/
+results/main/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# Intermediate research development files
+data/versions/v1/
+data/dataset_quality_review.csv
+data/dataset_quality_review_audited.csv
+data/reference_answers.csv
+data/evaluation_rubric.csv
+paper/research_protocol_before_cleanup.md
+paper/research_protocol_cleaned.md
+

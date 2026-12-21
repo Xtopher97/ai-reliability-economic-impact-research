@@ -1,0 +1,413 @@
+{
+    "validated_at": "2026-12-21T21:09:00.346850+00:00",
+    "total_checks": 80,
+    "passed_checks": 80,
+    "failed_checks": 0,
+    "status": "PASSED",
+    "dataset_hashes": {
+        "research_tasks.csv": "851d859b34624e938ee2c12f438fb00fb7f69433eb14eb9f6019a0fa2994012f",
+        "pilot_tasks.csv": "ad4deede18585ba986672a01e54f21f9917adc3662a8469afb54ff373e7a4a30"
+    },
+    "checks": [
+        {
+            "check": "research_tasks.csv: Backup integrity",
+            "passed": true,
+            "details": "SHA256: 772329aa8cf9db585ccb56fe092fefdd180e4b82d51534e063676d8da46789f2"
+        },
+        {
+            "check": "pilot_tasks.csv: Backup integrity",
+            "passed": true,
+            "details": "SHA256: 0c4a9a05b222b56592a153a7f7f839d2512ffb70cc3624412ffa537a0e4a6973"
+        },
+        {
+            "check": "research_tasks.csv: Task IDs preserved",
+            "passed": true,
+            "details": "Original: 50, Current: 50"
+        },
+        {
+            "check": "research_tasks.csv: Columns preserved",
+            "passed": true,
+            "details": "Comparing original and current field names."
+        },
+        {
+            "check": "BC001: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BC002: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BC003: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BC004: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BC005: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['task_description']; Actual: ['task_description']"
+        },
+        {
+            "check": "BC006: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BC007: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['task_description']; Actual: ['task_description']"
+        },
+        {
+            "check": "BC008: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BC009: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BC010: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DC001: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DC002: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DC003: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['input_data']; Actual: ['input_data']"
+        },
+        {
+            "check": "DC004: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DC005: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DC006: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DC007: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['input_data']; Actual: ['input_data']"
+        },
+        {
+            "check": "DC008: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['task_description']; Actual: ['task_description']"
+        },
+        {
+            "check": "DC009: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['input_data']; Actual: ['input_data']"
+        },
+        {
+            "check": "DC010: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DS001: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DS002: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DS003: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DS004: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DS005: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DS006: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['task_description']; Actual: ['task_description']"
+        },
+        {
+            "check": "DS007: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DS008: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DS009: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['task_description']; Actual: ['task_description']"
+        },
+        {
+            "check": "DS010: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DI001: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DI002: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DI003: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DI004: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['input_data', 'task_description']; Actual: ['input_data', 'task_description']"
+        },
+        {
+            "check": "DI005: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DI006: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['task_description']; Actual: ['task_description']"
+        },
+        {
+            "check": "DI007: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DI008: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DI009: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "DI010: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BD001: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BD002: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BD003: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BD004: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BD005: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BD006: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BD007: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BD008: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['task_description']; Actual: ['task_description']"
+        },
+        {
+            "check": "BD009: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['task_description']; Actual: ['task_description']"
+        },
+        {
+            "check": "BD010: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "pilot_tasks.csv: Task IDs preserved",
+            "passed": true,
+            "details": "Original: 5, Current: 5"
+        },
+        {
+            "check": "pilot_tasks.csv: Columns preserved",
+            "passed": true,
+            "details": "Comparing original and current field names."
+        },
+        {
+            "check": "PT001: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "PT002: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "PT003: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "PT004: Expected field changes",
+            "passed": true,
+            "details": "Expected: ['task_description']; Actual: ['task_description']"
+        },
+        {
+            "check": "PT005: Expected field changes",
+            "passed": true,
+            "details": "Expected: []; Actual: []"
+        },
+        {
+            "check": "BC005: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "BC007: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "DC003: input_data content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "DC007: input_data content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "DC008: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "DC009: input_data content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "DS006: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "DS009: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "DI004: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "DI004: input_data content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "DI006: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "BD008: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "BD009: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "PT004: task_description content",
+            "passed": true,
+            "details": "Missing required phrases: []"
+        },
+        {
+            "check": "Protocol: ## Task Difficulty Calibration",
+            "passed": true,
+            "details": "Checking required protocol text."
+        },
+        {
+            "check": "Protocol: ## Pilot Experiment Controls",
+            "passed": true,
+            "details": "Checking required protocol text."
+        },
+        {
+            "check": "Protocol: ## Human Baseline Controls",
+            "passed": true,
+            "details": "Checking required protocol text."
+        },
+        {
+            "check": "Protocol: PT001",
+            "passed": true,
+            "details": "Checking required protocol text."
+        },
+        {
+            "check": "Protocol: PT005",
+            "passed": true,
+            "details": "Checking required protocol text."
+        }
+    ]
+}

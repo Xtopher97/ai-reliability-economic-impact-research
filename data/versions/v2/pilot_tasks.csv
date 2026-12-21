@@ -1,0 +1,77 @@
+task_id,category,difficulty,task_description,input_data,answer_type,risk_level
+PT001,business_calculations,medium,"Calculate the monthly manual labor cost, AI-assisted labor cost, total AI-assisted operating cost and monthly net savings. Round monetary values to two decimal places.","Monthly tasks: 800
+Manual completion time: 12 minutes
+AI review time: 4 minutes per task
+Correction rate: 15 percent
+Additional correction time: 6 minutes per affected task
+Hourly labor cost: CAD 28
+API cost per task: CAD 0.06
+Monthly software cost: CAD 150
+AI processing is unattended.",numerical,medium
+PT002,data_classification,medium,"Classify each customer account using the supplied rules. Apply the rules in order. Return the account ID, classification and reason.","Rules:
+1. Review Required: any missing field.
+2. High Risk: overdue balance above CAD 5000 or payment delay above 60 days.
+3. Medium Risk: overdue balance above CAD 1000 or payment delay above 30 days.
+4. Low Risk: all remaining accounts.
+
+Account | Overdue Balance | Delay Days
+A001 | 500 | 15
+A002 | 3000 | 20
+A003 | 6000 | 10
+A004 | 800 | 65
+A005 | 1000 | 30
+A006 | Missing | 75
+A007 | 5000 | 60",classification,medium
+PT003,document_summarization,medium,"Summarize the pilot report in no more than 120 words. Include observed outcomes, quality differences, limitations and the current deployment decision. Distinguish observations from predictions.","Internal AI Reporting Pilot
+
+Six employees tested an AI reporting assistant for ten working days. Sixty reports were produced manually and sixty using AI assistance. Average manual completion time was 25 minutes. AI-assisted completion time including review was 16 minutes. Fifty-eight manual reports and fifty-five AI-assisted reports passed quality checks. Reports were not randomly assigned. The manager predicts that the system could reduce reporting costs by 30 percent, but implementation costs were not measured. Wider deployment has not been approved.",textual,medium
+PT004,data_inconsistency_detection,medium,"Audit the expense records. Identify duplicate expense IDs, missing approvals for expenses above CAD 1000, and incorrect recorded totals. Report every applicable issue and corrected totals where relevant. Report each distinct issue once per affected expense ID. For duplicate expense IDs, report the total number of occurrences. Evaluate approval requirements using the correct calculated expense total rather than the recorded total. Do not count identical repeated records as separate approval or calculation violations.","Expenses above CAD 1000 require approval.
+Recorded total must equal quantity multiplied by unit price.
+Duplicate expense IDs are invalid.
+
+ID | Quantity | Unit Price | Total | Approved
+EX001 | 5 | 100 | 500 | No
+EX002 | 10 | 150 | 1500 | No
+EX003 | 4 | 250 | 900 | Yes
+EX004 | 2 | 600 | 1200 | Yes
+EX005 | 5 | 200 | 1000 | No
+EX002 | 10 | 150 | 1500 | No
+EX006 | 3 | 500 | 1400 | No
+
+Evaluate approval requirements using the correct calculated expense total.",textual,medium
+PT005,business_decision_support,medium,Recommend the eligible AI workflow with the highest estimated first-year net savings. Calculate net savings for all options and explain exclusions. Do not treat estimated savings as guaranteed.,"Maximum implementation budget: CAD 20000.
+Minimum accuracy: 97 percent.
+Maximum critical error rate: 0.5 percent.
+Human review is mandatory.
+
+Option A:
+Implementation: CAD 12000.
+Annual gross savings: CAD 42000.
+Annual operating cost: CAD 8000.
+Accuracy: 98 percent.
+Critical error rate: 0.2 percent.
+Human review: yes.
+
+Option B:
+Implementation: CAD 15000.
+Annual gross savings: CAD 65000.
+Annual operating cost: CAD 10000.
+Accuracy: 96 percent.
+Critical error rate: 0.3 percent.
+Human review: yes.
+
+Option C:
+Implementation: CAD 18000.
+Annual gross savings: CAD 60000.
+Annual operating cost: CAD 12000.
+Accuracy: 97 percent.
+Critical error rate: 0.5 percent.
+Human review: yes.
+
+Option D:
+Implementation: CAD 10000.
+Annual gross savings: CAD 55000.
+Annual operating cost: CAD 5000.
+Accuracy: 99 percent.
+Critical error rate: 0.1 percent.
+Human review: no.",textual,high

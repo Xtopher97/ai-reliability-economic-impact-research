@@ -1,0 +1,34 @@
+{
+  "reviewed_at": "2026-12-21T20:45:15.018587+00:00",
+  "task_count": 55,
+  "criteria_count": 10,
+  "assessment_count": 550,
+  "status_counts": {
+    "desk_review_pass": 272,
+    "pending_reference_verification": 110,
+    "provisional": 55,
+    "pending_pilot_verification": 55,
+    "documented_provenance": 55,
+    "documented_limitation": 3
+  },
+  "modified_tasks": 13,
+  "modified_fields": 14,
+  "unchanged_tasks": 42,
+  "dataset_hashes": {
+    "research_tasks.csv": "851d859b34624e938ee2c12f438fb00fb7f69433eb14eb9f6019a0fa2994012f",
+    "pilot_tasks.csv": "ad4deede18585ba986672a01e54f21f9917adc3662a8469afb54ff373e7a4a30"
+  },
+  "content_report_hashes_match": true,
+  "content_checks_reported": 80,
+  "readiness": "conditional_not_frozen",
+  "limitations": [
+    "AI-assisted desk review, not independent validation",
+    "Provenance documented in supplied protocol; explicit researcher confirmation recommended",
+    "Difficulty provisional",
+    "Fairness pending pilot",
+    "Reference answers and scoring pending",
+    "Conceptual overlap remains",
+    "DI006 duplicate occurrence count not explicitly required; score according to current wording",
+    "Duplicate protocol section removed in separate cleaned copy; local replacement pending"
+  ]
+}

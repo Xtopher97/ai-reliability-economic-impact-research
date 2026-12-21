@@ -1,0 +1,165 @@
+{
+    "dataset_version": "2.0",
+    "verified_at_utc": "2026-12-21T22:58:42.666254+00:00",
+    "total_checks": 31,
+    "passed_checks": 31,
+    "failed_checks": 0,
+    "status": "PASSED",
+    "checks": [
+        {
+            "check": "Dataset version",
+            "passed": true,
+            "details": "Version: 2.0"
+        },
+        {
+            "check": "Dataset freeze status",
+            "passed": true,
+            "details": "Status: DATASET_CONTENT_FROZEN"
+        },
+        {
+            "check": "Manifest file count",
+            "passed": true,
+            "details": "Expected: 18, Actual: 18"
+        },
+        {
+            "check": "Recorded structural validation",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Recorded content validation",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Original frozen fingerprint: research_tasks.csv",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Original frozen fingerprint: pilot_tasks.csv",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "content_validation_report.json",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "dataset_change_log.csv",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "dataset_quality_review_final.csv",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "dataset_quality_summary.json",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "dataset_validation_report.json",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "generate_dataset.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "pilot_tasks.csv",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "research_protocol.md",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "research_tasks.csv",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "task_bank/__init__.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "task_bank/business_calculations.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "task_bank/business_decision_support.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "task_bank/data_classification.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "task_bank/data_inconsistency.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "task_bank/document_summarization.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "task_bank/pilot_tasks.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "validate_content.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "validate_dataset.py",
+            "passed": true,
+            "details": "SHA256 match: True; File size match: True"
+        },
+        {
+            "check": "Frozen file inventory",
+            "passed": true,
+            "details": "Unexpected files: []; Missing files: []"
+        },
+        {
+            "check": "Research task count",
+            "passed": true,
+            "details": "Actual: 50"
+        },
+        {
+            "check": "Pilot task count",
+            "passed": true,
+            "details": "Actual: 5"
+        },
+        {
+            "check": "Unique research task IDs",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Unique pilot task IDs",
+            "passed": true,
+            "details": ""
+        },
+        {
+            "check": "Research and pilot dataset separation",
+            "passed": true,
+            "details": "Overlapping task IDs: []"
+        }
+    ]
+}

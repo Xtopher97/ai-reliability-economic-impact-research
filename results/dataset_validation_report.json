@@ -1,0 +1,190 @@
+{
+    "validation_timestamp": "2026-12-21T21:08:51.407358+00:00",
+    "research_task_count": 50,
+    "pilot_task_count": 5,
+    "total_checks": 35,
+    "passed_checks": 35,
+    "failed_checks": 0,
+    "validation_status": "PASSED",
+    "dataset_hashes": {
+        "research_tasks.csv": "851d859b34624e938ee2c12f438fb00fb7f69433eb14eb9f6019a0fa2994012f",
+        "pilot_tasks.csv": "ad4deede18585ba986672a01e54f21f9917adc3662a8469afb54ff373e7a4a30"
+    },
+    "checks": [
+        {
+            "check": "Research dataset: Total task count",
+            "passed": true,
+            "details": "Expected: 50, Actual: 50"
+        },
+        {
+            "check": "Research dataset: Required columns",
+            "passed": true,
+            "details": "Missing columns: []"
+        },
+        {
+            "check": "Research dataset: Unique task IDs",
+            "passed": true,
+            "details": "Duplicate IDs: []"
+        },
+        {
+            "check": "Research dataset: No missing values",
+            "passed": true,
+            "details": "Missing values: {}"
+        },
+        {
+            "check": "Research dataset: Valid categories",
+            "passed": true,
+            "details": "Invalid categories: []"
+        },
+        {
+            "check": "Research dataset: Valid difficulty levels",
+            "passed": true,
+            "details": "Invalid difficulties: []"
+        },
+        {
+            "check": "Research dataset: Valid risk levels",
+            "passed": true,
+            "details": "Invalid risk levels: []"
+        },
+        {
+            "check": "Research dataset: Valid answer types",
+            "passed": true,
+            "details": "Invalid answer types: []"
+        },
+        {
+            "check": "Research dataset: No duplicate questions",
+            "passed": true,
+            "details": "Duplicate questions: []"
+        },
+        {
+            "check": "business_calculations: Task count",
+            "passed": true,
+            "details": "Expected: 10, Actual: 10"
+        },
+        {
+            "check": "business_calculations: Difficulty distribution",
+            "passed": true,
+            "details": "Actual: {'medium': 4, 'easy': 3, 'hard': 3}"
+        },
+        {
+            "check": "data_classification: Task count",
+            "passed": true,
+            "details": "Expected: 10, Actual: 10"
+        },
+        {
+            "check": "data_classification: Difficulty distribution",
+            "passed": true,
+            "details": "Actual: {'medium': 4, 'easy': 3, 'hard': 3}"
+        },
+        {
+            "check": "document_summarization: Task count",
+            "passed": true,
+            "details": "Expected: 10, Actual: 10"
+        },
+        {
+            "check": "document_summarization: Difficulty distribution",
+            "passed": true,
+            "details": "Actual: {'medium': 4, 'easy': 3, 'hard': 3}"
+        },
+        {
+            "check": "data_inconsistency_detection: Task count",
+            "passed": true,
+            "details": "Expected: 10, Actual: 10"
+        },
+        {
+            "check": "data_inconsistency_detection: Difficulty distribution",
+            "passed": true,
+            "details": "Actual: {'medium': 4, 'easy': 3, 'hard': 3}"
+        },
+        {
+            "check": "business_decision_support: Task count",
+            "passed": true,
+            "details": "Expected: 10, Actual: 10"
+        },
+        {
+            "check": "business_decision_support: Difficulty distribution",
+            "passed": true,
+            "details": "Actual: {'medium': 4, 'easy': 3, 'hard': 3}"
+        },
+        {
+            "check": "Pilot dataset: Total task count",
+            "passed": true,
+            "details": "Expected: 5, Actual: 5"
+        },
+        {
+            "check": "Pilot dataset: Required columns",
+            "passed": true,
+            "details": "Missing columns: []"
+        },
+        {
+            "check": "Pilot dataset: Unique task IDs",
+            "passed": true,
+            "details": "Duplicate IDs: []"
+        },
+        {
+            "check": "Pilot dataset: No missing values",
+            "passed": true,
+            "details": "Missing values: {}"
+        },
+        {
+            "check": "Pilot dataset: Valid categories",
+            "passed": true,
+            "details": "Invalid categories: []"
+        },
+        {
+            "check": "Pilot dataset: Valid difficulty levels",
+            "passed": true,
+            "details": "Invalid difficulties: []"
+        },
+        {
+            "check": "Pilot dataset: Valid risk levels",
+            "passed": true,
+            "details": "Invalid risk levels: []"
+        },
+        {
+            "check": "Pilot dataset: Valid answer types",
+            "passed": true,
+            "details": "Invalid answer types: []"
+        },
+        {
+            "check": "Pilot dataset: No duplicate questions",
+            "passed": true,
+            "details": "Duplicate questions: []"
+        },
+        {
+            "check": "Pilot coverage: business_calculations",
+            "passed": true,
+            "details": "Expected: 1, Actual: 1"
+        },
+        {
+            "check": "Pilot coverage: data_classification",
+            "passed": true,
+            "details": "Expected: 1, Actual: 1"
+        },
+        {
+            "check": "Pilot coverage: document_summarization",
+            "passed": true,
+            "details": "Expected: 1, Actual: 1"
+        },
+        {
+            "check": "Pilot coverage: data_inconsistency_detection",
+            "passed": true,
+            "details": "Expected: 1, Actual: 1"
+        },
+        {
+            "check": "Pilot coverage: business_decision_support",
+            "passed": true,
+            "details": "Expected: 1, Actual: 1"
+        },
+        {
+            "check": "Research and pilot task ID separation",
+            "passed": true,
+            "details": "Overlapping IDs: []"
+        },
+        {
+            "check": "Research and pilot question separation",
+            "passed": true,
+            "details": "Overlapping questions: 0"
+        }
+    ]
+}
